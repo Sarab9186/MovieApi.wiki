@@ -1,19 +1,19 @@
 
-Technologies used to build a project
+**Technologies used to build a project**
 
 1. Asp.Net Core 3.1
 2. Provided CSV data files as source data.
 
-Structure of a project
+**Structure of a project**
 
 Project is divided into three architectural layers
 
-Data layer (Movie.Data) which holds the mappings to our source database i.e. metadata.csv and stats.csv. It also has the helper classes for general error and operation result pattern implementation.
-Service Layer (Movie.Services) which communicates with our source database.
-Application Layer (MovieApi) - It's a Asp.Net core 3.1 Restful Api. It uses the dependency injection to inject
+**Data layer (Movie.Data)** which holds the mappings to our source database i.e. metadata.csv and stats.csv. It also has the helper classes for general error and operation result pattern implementation.
+**Service Layer (Movie.Services)** which communicates with our source database.
+**Application Layer (MovieApi) **- It's a Asp.Net core 3.1 Restful Api. It uses the dependency injection to inject
 the dependencies of our services in a  code.
 
-Following are the steps to run a project locally
+**Following are the steps to run a project locally**
 
 1. Clone the project from Git hub over here - https://github.com/Sarab9186/MovieApi
 2. Source data files metadata.csv and stats.csv are saved inside ../Movie.Data/SourceData folder.
