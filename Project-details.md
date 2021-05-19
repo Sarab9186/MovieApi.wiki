@@ -19,7 +19,7 @@ the dependencies of our services in a  code.
 
 1. Clone the project from Git hub over here - https://github.com/Sarab9186/MovieApi
 2. Source data files metadata.csv and stats.csv are saved inside ../Movie.Data/SourceData folder.
-3. The default url is set as http://localhost:58966/api. It is set in a launchSettings.json file.
+3. The default url is set as http://localhost:58966/api. It is set in a launchSettings.json file. All the three end points has base Api Url  as http://localhost:58966/api/movies.
 4. In order to test POST /metadata end point, run the MovieApi project locally. Use the [PostmanCollection](https://www.getpostman.com/collections/6b434dfa69f1ed118329) to import the postman collection   to test the /metadata end point. It saves the new movie meta data inside a C# list object called database and return the newly added movie meta data as a response. It returns following status responses
  4.1 200 - If new movie data is added successfully.
  4.2 500 - If new movie data is not added successfully, it returns 500 with non success message.
