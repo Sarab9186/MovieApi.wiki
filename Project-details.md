@@ -12,7 +12,7 @@ Project is divided into three architectural layers
 
 **Service Layer (Movie.Services)** which communicates with our source database.
 
-**Application Layer (MovieApi) **- It's a Asp.Net core 3.1 Restful Api. It uses the dependency injection to inject
+**Application Layer (MovieApi)** It's a Asp.Net core 3.1 Restful Api. It uses the dependency injection to inject
 the dependencies of our services in a  code.
 
 **Following are the steps to run a project locally**
